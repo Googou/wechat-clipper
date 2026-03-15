@@ -73,6 +73,7 @@
 title: 文章标题
 source: 原始链接
 tags: [AI工具, Agent]
+stage: 灵感
 relevance: 高
 saved: YYYY-MM-DD
 ---
@@ -90,7 +91,7 @@ saved: YYYY-MM-DD
 ## 依赖工具
 
 - `browser` - OpenClaw 浏览器控制
-- `Write` - 文件写入
+- `obsidian-cli` - Obsidian 文件操作（保护双向链接）
 - `exec` - 执行 Python 脚本
 
 ## 安装
