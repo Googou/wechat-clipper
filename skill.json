@@ -1,0 +1,21 @@
+{
+  "name": "wechat-clipper",
+  "version": "1.0.0",
+  "description": "微信文章自动剪藏到 Obsidian，支持 AI 摘要、去重检查、智能标签",
+  "author": "AI Allen",
+  "license": "MIT",
+  "tags": ["wechat", "obsidian", "clipper", "ai-summary", "automation"],
+  "triggers": [
+    "mp.weixin.qq.com",
+    "保存文章",
+    "剪藏到 Obsidian"
+  ],
+  "dependencies": {
+    "tools": ["browser", "Write", "exec"],
+    "python": ">=3.7"
+  },
+  "config": {
+    "obsidian_dir": "~/Documents/Obsidian/01-Clippings/",
+    "interests": ["AI工具", "销售管理", "SKG"]
+  }
+}
